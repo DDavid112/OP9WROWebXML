@@ -1,0 +1,175 @@
+{
+  "OP9WRO_orarend": {
+    "ora": [
+      {
+        "targy": "Elektronika és Elektrotechnika",
+        "idopont": {
+          "nap": "Hétfő",
+          "tol": "8:00",
+          "ig": "10:00"
+        },
+        "helyszin": "III. Előadó",
+        "oktato": "Szabó Norbert István",
+        "szak": "Mérnökinformatikus",
+        "_id": "01",
+        "_tipus": "Elmélet"
+      },
+      {
+        "targy": "Web technológiák 1.",
+        "idopont": {
+          "nap": "Hétfő",
+          "tol": "10:00",
+          "ig": "12:00"
+        },
+        "helyszin": "V. Előadó",
+        "oktato": "Dr. Agárdi Anita",
+        "szak": "Mérnökinformatikus",
+        "_id": "02",
+        "_tipus": "Elmélet"
+      },
+      {
+        "targy": "Angol műszaki szaknyelv",
+        "idopont": {
+          "nap": "Hétfő",
+          "tol": "12:00",
+          "ig": "14:00"
+        },
+        "helyszin": "A1/314",
+        "oktato": "Nagyné Varga Orsolya",
+        "szak": "Mérnökinformatikus",
+        "_id": "03",
+        "_tipus": "Szeminárium"
+      },
+      {
+        "targy": "Web technológiák 1.",
+        "idopont": {
+          "nap": "Hétfő",
+          "tol": "14:00",
+          "ig": "16:00"
+        },
+        "helyszin": "ln/101",
+        "oktato": "Dr. Agárdi Anita",
+        "szak": "Mérnökinformatikus",
+        "_id": "04",
+        "_tipus": "Gyakorlat"
+      },
+      {
+        "targy": "Mobil Programozás Alapok",
+        "idopont": {
+          "nap": "Hétfő",
+          "tol": "16:00",
+          "ig": "18:00"
+        },
+        "helyszin": "ln/101",
+        "oktato": "Dr. Agárdi Anita",
+        "szak": "Mérnökinformatikus",
+        "_id": "05",
+        "_tipus": "Elmélet"
+      },
+      {
+        "targy": "Mobil Programozás Alapok",
+        "idopont": {
+          "nap": "Hétfő",
+          "tol": "18:00",
+          "ig": "20:00"
+        },
+        "helyszin": "ln/101",
+        "oktato": "Dr. Agárdi Anita",
+        "szak": "Mérnökinformatikus",
+        "_id": "06",
+        "_tipus": "Gyakorlat"
+      },
+      {
+        "targy": "Mesterséges Intelligencia Alapok",
+        "idopont": {
+          "nap": "Kedd",
+          "tol": "8:00",
+          "ig": "10:00"
+        },
+        "helyszin": "XXXII. Előadó",
+        "oktato": "Kunné Dr. Tamás Judit",
+        "szak": "Mérnökinformatikus",
+        "_id": "07",
+        "_tipus": "Gyakorlat"
+      },
+      {
+        "targy": "Mesterséges Intelligencia Alapok",
+        "idopont": {
+          "nap": "Kedd",
+          "tol": "10:00",
+          "ig": "12:00"
+        },
+        "helyszin": "XXXIII. Előadó",
+        "oktato": "Kunné Dr. Tamás Judit",
+        "szak": "Mérnökinformatikus",
+        "_id": "08",
+        "_tipus": "Elmélet"
+      },
+      {
+        "targy": "Windows Rendszergazda",
+        "idopont": {
+          "nap": "Kedd",
+          "tol": "16:00",
+          "ig": "18:00"
+        },
+        "helyszin": "ln/103",
+        "oktato": "Huszák Péter",
+        "szak": "Mérnökinformatikus",
+        "_id": "09",
+        "_tipus": "Elmélet"
+      },
+      {
+        "targy": "Windows Rendszergazda",
+        "idopont": {
+          "nap": "Kedd",
+          "tol": "18:00",
+          "ig": "20:00"
+        },
+        "helyszin": "ln/103",
+        "oktato": "Huszák Péter",
+        "szak": "Mérnökinformatikus",
+        "_id": "10",
+        "_tipus": "Gyakorlat"
+      },
+      {
+        "targy": "Webes Adatkezező Környezetek",
+        "idopont": {
+          "nap": "Szerda",
+          "tol": "8:00",
+          "ig": "10:00"
+        },
+        "helyszin": "ln/202",
+        "oktato": "Dr. Kovács László József",
+        "szak": "Mérnökinformatikus",
+        "_id": "11",
+        "_tipus": "Elmélet"
+      },
+      {
+        "targy": "Webes Adatkezező Környezetek",
+        "idopont": {
+          "nap": "Szerda",
+          "tol": "12:00",
+          "ig": "14:00"
+        },
+        "helyszin": "ln/101",
+        "oktato": "Dr. Bednarik László",
+        "szak": "Mérnökinformatikus",
+        "_id": "12",
+        "_tipus": "Gyakorlat"
+      },
+      {
+        "targy": "Elektronika és Elektrotechnika",
+        "idopont": {
+          "nap": "Csütörtök",
+          "tol": "12:00",
+          "ig": "14:00"
+        },
+        "helyszin": "A1/316",
+        "oktato": "Szabó Norbert István",
+        "szak": "Mérnökinformatikus",
+        "_id": "13",
+        "_tipus": "Gyakorlat"
+      }
+    ]
+  }
+}
