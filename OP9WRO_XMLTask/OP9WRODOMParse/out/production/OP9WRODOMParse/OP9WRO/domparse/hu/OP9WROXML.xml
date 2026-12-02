@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OP9WRO_barackos xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+    <!-- Termelők -->
+    <Termelő termelő_id="tr_01">
+        <név>Nagy Elemér</név>
+        <dolgozók_száma>4</dolgozók_száma>
+        <elérhetőség>
+            <telefonszám>+36 30 325 2362</telefonszám>
+            <email>nagy.elemer@gmail.com</email>
+        </elérhetőség>
+    </Termelő>
+    <Termelő termelő_id="tr_02">
+        <név>Kecskeméti Gyümölcs Kft.</név>
+        <dolgozók_száma>12</dolgozók_száma>
+        <elérhetőség>
+            <telefonszám>+36 76 555 2104</telefonszám>
+            <email>info@kecskemetigyumolcs.hu</email>
+        </elérhetőség>
+    </Termelő>
+    <Termelő termelő_id="tr_03">
+        <név>Kovács Barackos Bt.</név>
+        <dolgozók_száma>7</dolgozók_száma>
+        <elérhetőség>
+            <telefonszám>+36 20 481 3920</telefonszám>
+            <email>kovacs.barackos@freemail.hu</email>
+        </elérhetőség>
+    </Termelő>
+
+    <!-- Földek -->
+    <Föld helyrajzi_szám="0452/3" termelő_id="tr_01">
+        <terület_ha>3.5</terület_ha>
+        <koordináták>
+            <szélesség>46.9062</szélesség>
+            <hosszúság>19.6913</hosszúság>
+        </koordináták>
+    </Föld>
+    <Föld helyrajzi_szám="0452/7" termelő_id="tr_01">
+        <terület_ha>2</terület_ha>
+        <koordináták>
+            <szélesség>46.9125</szélesség>
+            <hosszúság>19.7044</hosszúság>
+        </koordináták>
+    </Föld>
+    <Föld helyrajzi_szám="1123/1" termelő_id="tr_02">
+        <terület_ha>4.2</terület_ha>
+        <koordináták>
+            <szélesség>46.8711</szélesség>
+            <hosszúság>19.6530</hosszúság>
+        </koordináták>
+    </Föld>
+    <Föld helyrajzi_szám="0871/2" termelő_id="tr_03">
+        <terület_ha>5</terület_ha>
+        <koordináták>
+            <szélesség>47.1726</szélesség>
+            <hosszúság>19.7985</hosszúság>
+        </koordináták>
+    </Föld>
+
+    <!-- Terem -->
+    <Terem helyrajzi_szám="0452/3" fajta_id="bf_01">
+        <ültetett_fák_száma>700</ültetett_fák_száma>
+    </Terem>
+    <Terem helyrajzi_szám="0452/3" fajta_id="bf_02">
+        <ültetett_fák_száma>550</ültetett_fák_száma>
+    </Terem>
+    <Terem helyrajzi_szám="0452/7" fajta_id="bf_03">
+        <ültetett_fák_száma>800</ültetett_fák_száma>
+    </Terem>
+    <Terem helyrajzi_szám="1123/1" fajta_id="bf_01">
+        <ültetett_fák_száma>1100</ültetett_fák_száma>
+    </Terem>
+    <Terem helyrajzi_szám="1123/1" fajta_id="bf_02">
+        <ültetett_fák_száma>900</ültetett_fák_száma>
+    </Terem>
+    <Terem helyrajzi_szám="0871/2" fajta_id="bf_03">
+        <ültetett_fák_száma>1250</ültetett_fák_száma>
+    </Terem>
+
+    <!-- Szüretek -->
+    <Szüret szüret_id="sz_01" helyrajzi_szám="0452/3" fajta_id="bf_01" raktár_id="r_01">
+        <dátum>2026-07-14</dátum>
+        <mennyiség_kg>3200</mennyiség_kg>
+    </Szüret>
+    <Szüret szüret_id="sz_02" helyrajzi_szám="1123/1" fajta_id="bf_01" raktár_id="r_02">
+        <dátum>2026-07-16</dátum>
+        <mennyiség_kg>5100</mennyiség_kg>
+    </Szüret>
+    <Szüret szüret_id="sz_03" helyrajzi_szám="0452/7" fajta_id="bf_03" raktár_id="r_01">
+        <dátum>2026-07-25</dátum>
+        <mennyiség_kg>4300</mennyiség_kg>
+    </Szüret>
+    <Szüret szüret_id="sz_04" helyrajzi_szám="0871/2" fajta_id="bf_03" raktár_id="r_03">
+        <dátum>2026-07-28</dátum>
+        <mennyiség_kg>6700</mennyiség_kg>
+    </Szüret>
+    <Szüret szüret_id="sz_05" helyrajzi_szám="1123/1" fajta_id="bf_02" raktár_id="r_02">
+        <dátum>2026-09-08</dátum>
+        <mennyiség_kg>4800</mennyiség_kg>
+    </Szüret>
+
+    <!-- Raktárak -->
+    <Raktár raktár_id="r_01">
+        <cím>6000 Kecskemét, Szolnoki út 42.</cím>
+        <hűtők_száma>3</hűtők_száma>
+        <befogadóképesség_kg>20000</befogadóképesség_kg>
+    </Raktár>
+    <Raktár raktár_id="r_02">
+        <cím>6000 Kecskemét, Ipari park 7.</cím>
+        <hűtők_száma>6</hűtők_száma>
+        <befogadóképesség_kg>45000</befogadóképesség_kg>
+    </Raktár>
+    <Raktár raktár_id="r_03">
+        <cím>2700 Cegléd, Kossuth Ferenc utca 115.</cím>
+        <hűtők_száma>4</hűtők_száma>
+        <befogadóképesség_kg>30000</befogadóképesség_kg>
+    </Raktár>
+
+    <!-- Fajták -->
+    <Barackfajta fajta_id="bf_01">
+        <név>Jumbo</név>
+        <érési_idő>július közepe</érési_idő>
+    </Barackfajta>
+    <Barackfajta fajta_id="bf_02">
+        <név>Őszi</név>
+        <érési_idő>szeptember</érési_idő>
+    </Barackfajta>
+    <Barackfajta fajta_id="bf_03">
+        <név>Ceglédi óriás</név>
+        <érési_idő>július vége</érési_idő>
+    </Barackfajta>
+
+    <!-- Vásárlások -->
+    <Vásárlás vásárlás_id="va_01" fajta_id="bf_01" termelő_id="tr_01" vásárló_id="vo_01">
+        <dátum>2026-07-15</dátum>
+        <mennyiség_kg>1500</mennyiség_kg>
+        <fizetett_összeg>900000</fizetett_összeg>
+        <egységár>600</egységár>
+    </Vásárlás>
+    <Vásárlás vásárlás_id="va_02" fajta_id="bf_01" termelő_id="tr_02" vásárló_id="vo_03">
+        <dátum>2026-07-17</dátum>
+        <mennyiség_kg>3000</mennyiség_kg>
+        <fizetett_összeg>1650000</fizetett_összeg>
+        <egységár>550</egységár>
+    </Vásárlás>
+    <Vásárlás vásárlás_id="va_03" fajta_id="bf_03" termelő_id="tr_01" vásárló_id="vo_02">
+        <dátum>2026-07-26</dátum>
+        <mennyiség_kg>50</mennyiség_kg>
+        <fizetett_összeg>40000</fizetett_összeg>
+        <egységár>800</egységár>
+    </Vásárlás>
+    <Vásárlás vásárlás_id="va_04" fajta_id="bf_03" termelő_id="tr_03" vásárló_id="vo_03">
+        <dátum>2026-07-29</dátum>
+        <mennyiség_kg>4000</mennyiség_kg>
+        <fizetett_összeg>2800000</fizetett_összeg>
+        <egységár>700</egységár>
+    </Vásárlás>
+    <Vásárlás vásárlás_id="va_05" fajta_id="bf_02" termelő_id="tr_02" vásárló_id="vo_01">
+        <dátum>2026-09-09</dátum>
+        <mennyiség_kg>2000</mennyiség_kg>
+        <fizetett_összeg>1300000</fizetett_összeg>
+        <egységár>650</egységár>
+    </Vásárlás>
+
+    <!-- Vásárlók -->
+    <Vásárló vásárló_id="vo_01">
+        <név>Friss Gyümölcs Kft.</név>
+        <email>frissgyumolcs@gmail.com</email>
+        <telefonszám>+36 30 235 6343</telefonszám>
+        <telefonszám>+36 30 257 7346</telefonszám>
+        <lakcím>
+            <irányítószám>1097</irányítószám>
+            <település>Budapest</település>
+            <utca_házszám>Petőfi Sándor utca 16.</utca_házszám>
+        </lakcím>
+    </Vásárló>
+    <Vásárló vásárló_id="vo_02">
+        <név>Szabó Mária</név>
+        <email>szabomaria@gmail.com</email>
+        <telefonszám>+36 30 515 2626</telefonszám>
+        <lakcím>
+            <irányítószám>6000</irányítószám>
+            <település>Kecskemét</település>
+            <utca_házszám>Rákóczi Ferenc út 18.</utca_házszám>
+        </lakcím>
+    </Vásárló>
+    <Vásárló vásárló_id="vo_03">
+        <név>Abaúj Gyümölcs Nagyker Zrt.</név>
+        <email>agyumolcsnagyker@gmail.com</email>
+        <telefonszám>+36 30 414 2362</telefonszám>
+        <telefonszám>+36 30 512 6123</telefonszám>
+        <lakcím>
+            <irányítószám>6100</irányítószám>
+            <település>Kiskunfélegyháza</település>
+            <utca_házszám>Szegedi út 60.</utca_házszám>
+        </lakcím>
+    </Vásárló>
+
+</OP9WRO_barackos>
