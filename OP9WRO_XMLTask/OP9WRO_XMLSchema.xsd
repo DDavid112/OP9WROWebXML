@@ -46,6 +46,12 @@
             <xs:field xpath="@vásárló_id"/>
         </xs:key>
 
+        <!-- 1:1 kapcsolat (Termelő - Föld): egy termelőhöz legfeljebb egy föld tartozhat -->
+        <xs:unique name="föld_termelő_egyedi">
+            <xs:selector xpath="Föld"/>
+            <xs:field xpath="@termelő_id"/>
+        </xs:unique>
+
         <!-- N:M kapcsolat összetett kulcsa -->
         <xs:key name="terem_kulcs">
             <xs:selector xpath="Terem"/>
